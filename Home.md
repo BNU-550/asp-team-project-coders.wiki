@@ -9,7 +9,7 @@ Team Coders Members:
 
 # Project Background 
 
-The project is an online shopping website that focuses on selling electronics such as consoles or mobile phones. This website will allow users to search for a certain brand or spec of phone i.e the camera quality, memory size or colour. This will allow the customer to navigate around the website and find the product they are interested in with ease. The layout will be simple and easy to read with a nice clean interface allowing the customer to easily select or view products without having to read or try and find features throughout the website. The application will use a login system allowing an admin user to adjust stock figures and create new listings/remove.
+The project is an online shopping management website that will list available items to customers. This website will allow users to search for a certain brand or spec of phone i.e the camera quality, memory size or colour. This will allow the customer to navigate around the website and find the product they are interested in with ease. The layout will be simple and easy to read with a nice clean interface allowing the customer to easily select or view products without having to read or try and find features throughout the website. The application will use a login system allowing an admin user to adjust stock figures and create new listings/remove.
 
 ## Requirement Features
 
