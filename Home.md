@@ -23,6 +23,8 @@ The project is an online shopping website that focuses on selling mobile phones.
 * Search function 
 * Filter function
 * Update base with Sale, delivery of stock, Remove/Add stock 
+* Description of each item for the user
+
 
 
 
