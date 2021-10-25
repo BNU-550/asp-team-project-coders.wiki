@@ -4,7 +4,7 @@ CO550 Web Applications
 
 Team Coders Members:
 
-* Louis Symons | Lead Programmer 
+* Louis Symons 
 
 # Project Background 
 
