@@ -14,6 +14,8 @@ This website specializes in selling only brand new Apple iPhones. We will only s
 
 * Product list page 
 This will be the page that will load when the customer enters the site. It will list the products we sell with each product listed with the image and price. This will be the main browsing page.
+
+
 * Individual Product page
 This will give detail of the selected product. Description, Memory size, camera quality, colour and price. There will be a section under the product for reviews.
 * Payment Page
