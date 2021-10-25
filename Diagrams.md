@@ -5,3 +5,6 @@
 
 ## Employee UseCase
 ![UseCase Diagram](https://github.com/BNU-550/asp-team-project-coders/blob/main/Screenshots/Employee%20UseCase%20Diagram.png)
+
+## Class Diagram
+![UseCase Diagram](https://github.com/BNU-550/asp-team-project-coders/blob/main/Screenshots/Class%20Diagram.png)
