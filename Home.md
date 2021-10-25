@@ -8,21 +8,24 @@ Team Coders Members:
 
 # Project Background 
 
-The project is an online shopping management website that will list available items to customers. This website will allow users to search for a certain brand or spec of phone i.e the camera quality, memory size or colour. This will allow the customer to navigate around the website and find the product they are interested in with ease. The layout will be simple and easy to read with a nice clean interface allowing the customer to easily select or view products without having to read or try and find features throughout the website. The application will use a login system allowing an admin user to adjust stock figures and create new listings/remove.
+This website specializes in selling only brand new Apple iPhones. We will only sell the top-end iPhones, we only stock unlocked iPhones so you are free to get a sim with a provider of your choice. This website will allow users to search for a spec of phone i.e the camera quality, memory size or colour then filter accordingly. This will allow the customer to navigate around the website and find the product they are interested in with ease. On keeping the shopping simple and easy, the layout will be simple and easy to read with a nice clean interface allowing the customer to easily select or view products without having to read or try and find features throughout the website. Customers will be able to review Products which will then be viewable to other customers  The application will use a login system allowing an admin user to adjust stock figures and create new listings/remove. The Admin will be able to also check stock figures and sales reports. 
 
 ## Requirement Features
 
-* Home page
-* Product list page
+* Product list page 
+- This will be the page that will load when the customer enters the site. It will list the products we sell with each product listed with the image and price. This will be the main browsing page.
 * Individual Product page
-* About us page
+- This will give detail of the selected product. Description, Memory size, camera quality, colour and price. There will be a section under the product for reviews.
 * Payment Page
-* Contact us page
-* Hamburger Menu for mobile users
+- This will take the customer's order details and provide a final price, then request payments details. 
 * Search function 
+- The search function will be able to pick out certain modules or colours.
 * Filter function
-* Update base with Sale, delivery of stock, Remove/Add stock 
-* Description of each item for the user
+- This filter will be able to select what colour, memory size or camera quality. 
+* Update base.
+- The database will be updated with sales, removing or adding stock.
+* Reviews
+- This will allow a customer to leave a review on an item that will then be displayed below that item for other customers to see.
 
 
 
