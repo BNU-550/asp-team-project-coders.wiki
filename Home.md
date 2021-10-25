@@ -13,20 +13,19 @@ This website specializes in selling only brand new Apple iPhones. We will only s
 ## Requirement Features
 
 * Product list page 
-- This will be the page that will load when the customer enters the site. It will list the products we sell with each product listed with the image and price. This will be the main browsing page.
-
+This will be the page that will load when the customer enters the site. It will list the products we sell with each product listed with the image and price. This will be the main browsing page.
 * Individual Product page
-- This will give detail of the selected product. Description, Memory size, camera quality, colour and price. There will be a section under the product for reviews.
+This will give detail of the selected product. Description, Memory size, camera quality, colour and price. There will be a section under the product for reviews.
 * Payment Page
-- This will take the customer's order details and provide a final price, then request payments details. 
+This will take the customer's order details and provide a final price, then request payments details. 
 * Search function 
-- The search function will be able to pick out certain modules or colours.
+The search function will be able to pick out certain modules or colours.
 * Filter function
-- This filter will be able to select what colour, memory size or camera quality. 
+This filter will be able to select what colour, memory size or camera quality. 
 * Update base.
-- The database will be updated with sales, removing or adding stock.
+The database will be updated with sales, removing or adding stock.
 * Reviews
-- This will allow a customer to leave a review on an item that will then be displayed below that item for other customers to see.
+This will allow a customer to leave a review on an item that will then be displayed below that item for other customers to see.
 
 
 
