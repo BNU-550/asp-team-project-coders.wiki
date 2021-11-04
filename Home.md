@@ -44,6 +44,22 @@ The database will be updated with sales, removing or adding stock.
 This will allow a customer to leave a review on an item that will then be displayed below that item for other customers to see.
 
 
+* Sign in function
+
+
+The Customer and user will be able to sign in to the system and have different access levels. So admin will be able to edit or adjust stock and the customer will be able to view orders and change address.
+
+
+* Basket function
+
+The User will be able to add products to a basket and see a total for the basket and edit the basket.
+
+
+
+* Payment function
+
+
+The User will be able to add a card payment method before making a purchase.
 
 
 
